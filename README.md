@@ -4,7 +4,12 @@
 
 > **Proprietary Software — All Rights Reserved**  
 > **Copyright © 2026 Parsgrand (پارسگرند)** • `info@parsgrand.ir`  
-> Public visibility of this repository is strictly for ownership record. **No permission is granted** to use, copy, modify, distribute, or deploy this software or any part of its source code or assets without prior express written authorization from the owner. See [LICENSE](LICENSE).
+> Official Android installers are available for end-user download in [**GitHub Releases**](https://github.com/parsphoenix/matnbebin/releases). Source code visibility is strictly for ownership record; **no permission is granted** to use, copy, modify, distribute, or deploy the source code or assets without prior express written authorization from the owner. See [LICENSE](LICENSE).
+
+## Download (Android)
+
+- **Latest Release:** [`Matnbebin-v1.0.0.apk`](https://github.com/parsphoenix/matnbebin/releases/tag/v1.0.0) (Universal APK, Android 8.0+ / API 26+, Android 10+ recommended for internal playback capture)
+- **SHA-256:** `B96394E1EBB88BDD39B0A46E1CBE0B2D47E078B12DE513234B8AB3490BDE301D`
 
 Matnbebin captures spoken audio from playing videos or live surroundings (within each operating system's real security boundaries), transcribes speech in real time, detects the spoken language automatically, translates it contextually preserving speaker tone and terminology, and renders customizable subtitles.
 
@@ -102,4 +107,4 @@ matnbebin/
 - **Contact:** `info@parsgrand.ir`
 - **License:** Proprietary — All Rights Reserved ([LICENSE](LICENSE))
 
-All source code, documentation, and assets in this repository are strictly proprietary. Unauthorized use, copying, modification, distribution, or deployment is prohibited without prior written permission from **Parsgrand**.
+All source code, documentation, and assets in this repository are strictly proprietary. Unauthorized use, copying, modification, distribution, or deployment of the source code is prohibited without prior written permission from **Parsgrand**. Official compiled binaries downloaded from [GitHub Releases](https://github.com/parsphoenix/matnbebin/releases) are licensed solely for personal end-user installation without modification or redistribution.

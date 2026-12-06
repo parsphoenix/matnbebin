@@ -17,12 +17,21 @@ Official Repository: https://github.com/parsphoenix/matnbebin
    under any copyright, patent, trademark, or trade secret law. Without the
    prior express written permission of Parsgrand (info@parsgrand.ir), you may
    NOT, in whole or in part, for either commercial or non-commercial purposes:
-     - Use, execute, run, compile, or deploy the Software;
-     - Copy, reproduce, clone for reuse, or redistribute the Software;
-     - Modify, adapt, translate, merge, or create derivative works based on the
-       Software;
+     - Use, execute, run, compile, or deploy the Software source code;
+     - Copy, reproduce, clone for reuse, or redistribute the Software or its
+       binary installers;
+     - Modify, adapt, translate, merge, decompile, reverse-engineer, or create
+       derivative works based on the Software;
      - Publish, sublicense, sell, rent, lease, transfer, or host the Software as
        a service.
+
+   Exception for Official Compiled Releases:
+   End users may download and install unmodified official binary packages
+   (such as APK installers) published directly by the owner in the Official
+   Repository Releases section (https://github.com/parsphoenix/matnbebin/releases)
+   solely for personal end-user execution. This exception grants no rights to
+   the source code and does not permit modification, reverse-engineering,
+   re-hosting, or redistribution of the binary packages.
 
 3. Public Repository Notice
    Visibility of this repository on GitHub is strictly for ownership record and
